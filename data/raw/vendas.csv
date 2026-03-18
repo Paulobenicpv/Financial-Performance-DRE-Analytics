@@ -1,0 +1,6 @@
+data,cliente,produto,receita,custo,despesa_marketing,despesa_operacional
+2025-01-01,Empresa A,Produto A,12000,5000,1200,1800
+2025-01-02,Empresa B,Produto B,18000,7000,1500,2000
+2025-01-03,Empresa C,Produto C,22000,8000,2000,2500
+2025-01-04,Empresa A,Produto B,16000,6000,1400,2100
+2025-01-05,Empresa D,Produto A,14000,5200,1200,1900
