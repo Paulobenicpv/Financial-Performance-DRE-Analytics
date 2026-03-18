@@ -168,7 +168,7 @@ Lucro Operacional ->Resultado final
 
 # Execução do Projeto
 1️⃣ Clonar o repositório
-git clone https://github.com/seu-usuario/financial-performance-dre-analytics.git
+git clone git@github.com:Paulobenicpv/Financial-Performance-DRE-Analytics.git
 
 2️⃣ Acessar o diretório
 cd financial-performance-dre-analytics
